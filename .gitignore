@@ -1,0 +1,13 @@
+# Large data files (exceed GitHub 100MB limit)
+freiburg_streets.geojson
+
+# Cache and temp
+cache/
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
